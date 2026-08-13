@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pesquisa de Séries</title>
+</head>
+<body>
+
+    <h1>Pesquisa de Séries</h1>
+
+    <form action="https://webhooksite.net/88cca7ca-b7ae-4ef6-8805-e5638b462c3f" method="post">
+
+        <fieldset>
+            <legend>Informações do Usuário</legend>
+
+            <label for="nome">Nome:</label><br>
+            <input type="text" id="nome" name="nome" required maxlength="50">
+
+            <br><br>
+
+            <label for="cidade">Cidade:</label><br>
+            <select id="cidade" name="cidade">
+                <option value="" disabled selected>Escolha</option>
+                <option>Picos</option>
+                <option>Jaicós</option>
+                <option>Itainópolis</option>
+                <option>Geminiano</option>
+                <option>Sussuapara</option>
+                <option>Dom Expedito Lopes</option>
+                <option>Outra</option>
+            </select>
+
+            <br><br>
+
+            <label for="serie">Qual série você quer assistir?</label><br>
+            <select id="serie" name="serie">
+                <option value="" disabled selected>Escolha</option>
+                <option>La Casa de Papel</option>
+                <option>Sintonia</option>
+                <option>Cobra Kai</option>
+                <option>Stranger Things</option>
+                <option>You</option>
+                <option>Outra</option>
+            </select>
+
+            <br><br>
+
+            <label for="favorita">Digite sua série favorita:</label><br>
+            <input type="text" id="favorita" name="favorita">
+
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Enviar">
+
+    </form>
+
+</body>
+</html>
